@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>FormUygulama</RootNamespace>
+    <AssemblyName>FormUygulama</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="EntityFramework" Version="6.4.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Paylaşılan veri katmanını kütüphane olarak kullanır -->
+    <ProjectReference Include="..\..\OkulVeri\OkulVeri.csproj" />
+  </ItemGroup>
+
+</Project>
